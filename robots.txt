@@ -1,0 +1,4 @@
+# 임시 미리보기(GitHub Pages) — 검색 노출 방지를 위해 전체 크롤링 차단 (임시 조치)
+# 원본 시안의 robots.txt는 work/utopia-landing-mockup/robots.txt 에 그대로 보존되어 있습니다.
+User-agent: *
+Disallow: /
